@@ -16,3 +16,6 @@ VS Extensibility is a technology that changed over years and one that that lacks
 
 # Talks
 * [VSX212: Adding a Language Service into Visual Studio 2010](http://channel9.msdn.com/Blogs/VSIPMarketing/VSX212-Adding-a-Language-Service-into-Visual-Studio-2010)
+
+# Books
+* [WiX 3.6: A Developer's Guide to Windows Installer XML](https://www.packtpub.com/application-development/wix-36-developers-guide-windows-installer-xml)
