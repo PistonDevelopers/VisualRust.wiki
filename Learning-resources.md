@@ -7,6 +7,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
   * [Working with Hierarchies, Part 3](https://learnvsxnow.codeplex.com/)
   * [Working with Hierarchies, Part 4](https://learnvsxnow.codeplex.com/)
   * [Working with Hierarchies, Part 5](https://learnvsxnow.codeplex.com/)
+* [WiX 3.X tutorial](http://wix.tramontana.co.hu/)
 
 # Projects
 * [PyTools](http://pytools.codeplex.com/)
