@@ -1,7 +1,6 @@
-# Learning resources
 VS Extensibility is a technology that changed over years and one that that lacks clear and organized documentation. There are few helpful resources when working on it.
 
-## Articles
+# Articles
 * [LearnVSXNow](https://learnvsxnow.codeplex.com/)
   * [Working with Hierarchies, Part 1](https://learnvsxnow.codeplex.com/)
   * [Working with Hierarchies, Part 2](https://learnvsxnow.codeplex.com/)
@@ -9,6 +8,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
   * [Working with Hierarchies, Part 4](https://learnvsxnow.codeplex.com/)
   * [Working with Hierarchies, Part 5](https://learnvsxnow.codeplex.com/)
 
-## Projects
+# Projects
 * [PyTools](http://pytools.codeplex.com/)
 * [Visual F# Tools](https://visualfsharp.codeplex.com/)
+* [IronPython Samples](http://code.msdn.microsoft.com/IronPython-Integration-6b03988d)
