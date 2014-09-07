@@ -5,8 +5,8 @@ VS Extensibility is a technology that changed over years and one that that lacks
   * [Working with Hierarchies Part 1 - Hierarchy Basics](http://dotneteers.net/blogs/divedeeper/archive/2008/10/07/LearnVSXNowPart34.aspx)
   * [Working with Hierarchies Part 2 - Internal Structure of Hierarchies](http://dotneteers.net/blogs/divedeeper/archive/2008/10/09/LearnVSXNowPart35.aspx)
   * [Working with Hierarchies Part 3 - Properties and Hierarchy Traversal](http://dotneteers.net/blogs/divedeeper/archive/2008/10/16/LearnVSXNowPart36.aspx)
-  * [http://dotneteers.net/blogs/divedeeper/archive/2008/12/03/LearnVSXNowPart39.aspx](http://dotneteers.net/blogs/divedeeper/archive/2008/12/03/LearnVSXNowPart39.aspx)
-  * [http://dotneteers.net/blogs/divedeeper/archive/2008/12/05/LearnVSXNowPart40.aspx](http://dotneteers.net/blogs/divedeeper/archive/2008/12/05/LearnVSXNowPart40.aspx)
+  * [Working with Hierarchies Part 4 - Hierarchy Windows](http://dotneteers.net/blogs/divedeeper/archive/2008/12/03/LearnVSXNowPart39.aspx)
+  * [Working with Hierarchies Part 5 - Managed Classes for Custom Hierarchies](http://dotneteers.net/blogs/divedeeper/archive/2008/12/05/LearnVSXNowPart40.aspx)
 * [WiX 3.X tutorial](http://wix.tramontana.co.hu/tutorial)
 
 # Projects
