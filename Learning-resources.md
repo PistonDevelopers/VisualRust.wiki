@@ -2,6 +2,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
 
 # Articles
 * [LearnVSXNow](https://learnvsxnow.codeplex.com/)
+  * [Basic VSX ideas](http://dotneteers.net/blogs/divedeeper/archive/2008/01/11/LearnVSXNowPart5.aspx)
   * [Working with Hierarchies Part 1 - Hierarchy Basics](http://dotneteers.net/blogs/divedeeper/archive/2008/10/07/LearnVSXNowPart34.aspx)
   * [Working with Hierarchies Part 2 - Internal Structure of Hierarchies](http://dotneteers.net/blogs/divedeeper/archive/2008/10/09/LearnVSXNowPart35.aspx)
   * [Working with Hierarchies Part 3 - Properties and Hierarchy Traversal](http://dotneteers.net/blogs/divedeeper/archive/2008/10/16/LearnVSXNowPart36.aspx)
