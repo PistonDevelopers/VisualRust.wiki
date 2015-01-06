@@ -15,6 +15,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
 # Projects
 * [PyTools](http://pytools.codeplex.com/)
 * [Visual F# Tools](https://visualfsharp.codeplex.com/)
+* [Visual D](https://github.com/D-Programming-Language/visuald)
 * [IronPython Samples](http://code.msdn.microsoft.com/IronPython-Integration-6b03988d)
 * [MPF for Projects - Visual Studio 2012](https://mpfproj11.codeplex.com/)
 
