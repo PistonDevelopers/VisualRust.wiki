@@ -18,7 +18,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
 * [Nemerle](https://github.com/rsdn/nemerle)
 * [IronPython Samples](http://code.msdn.microsoft.com/IronPython-Integration-6b03988d)
 * [MPF for Projects - Visual Studio 2012](https://mpfproj11.codeplex.com/)
-* [PowerShell Tools for Visual Studio](https://github.com/Microsoft/poshtools)
+* [PowerShell Tools for Visual Studio](https://github.com/Microsoft/poshtools) and [Microsoft Fork](https://github.com/Microsoft/poshtools)
 * [Node.js Tools for Visual Studio](https://github.com/Microsoft/nodejstools)
 
 # Talks
