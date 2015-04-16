@@ -19,6 +19,7 @@ VS Extensibility is a technology that changed over years and one that that lacks
 * [IronPython Samples](http://code.msdn.microsoft.com/IronPython-Integration-6b03988d)
 * [MPF for Projects - Visual Studio 2012](https://mpfproj11.codeplex.com/)
 * [PowerShell Tools for Visual Studio](https://github.com/Microsoft/poshtools)
+* [Node.js Tools for Visual Studio](https://github.com/Microsoft/nodejstools)
 
 # Talks
 * [VSX212: Adding a Language Service into Visual Studio 2010](http://channel9.msdn.com/Blogs/VSIPMarketing/VSX212-Adding-a-Language-Service-into-Visual-Studio-2010)
