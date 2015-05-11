@@ -1,6 +1,7 @@
 VS Extensibility is a technology that changed over years and one that that lacks clear and organized documentation. There are few helpful resources when working on it.
 
 # Articles
+* [Adventures in Visual Studio Extension Development](http://schmalls.com/2015/01/09/adventures-in-visual-studio-extension-development-part-1)
 * [LearnVSXNow](https://learnvsxnow.codeplex.com/)
   * [Basic VSX ideas](http://dotneteers.net/blogs/divedeeper/archive/2008/01/11/LearnVSXNowPart5.aspx)
   * [Working with Hierarchies Part 1 - Hierarchy Basics](http://dotneteers.net/blogs/divedeeper/archive/2008/10/07/LearnVSXNowPart34.aspx)
