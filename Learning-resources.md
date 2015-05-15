@@ -14,13 +14,14 @@ VS Extensibility is a technology that changed over years and one that that lacks
 * [Using EnableVSIPLogging to identify menus and commands](http://blogs.msdn.com/b/dr._ex/archive/2007/04/17/using-enablevsiplogging-to-identify-menus-and-commands-with-vs-2005-sp1.aspx)
 
 # Projects
-* [PyTools](http://pytools.codeplex.com/)
+* [Python Tools](https://github.com/Microsoft/PTVS)
 * [Visual F# Tools](https://visualfsharp.codeplex.com/)
 * [Nemerle](https://github.com/rsdn/nemerle)
 * [IronPython Samples](http://code.msdn.microsoft.com/IronPython-Integration-6b03988d)
 * [MPF for Projects - Visual Studio 2012](https://mpfproj11.codeplex.com/)
 * [PowerShell Tools for Visual Studio](https://github.com/Microsoft/poshtools) and [Microsoft Fork](https://github.com/Microsoft/poshtools)
 * [Node.js Tools for Visual Studio](https://github.com/Microsoft/nodejstools)
+* [SassyStudio](https://github.com/darrenkopp/SassyStudio)
 
 # Talks
 * [VSX212: Adding a Language Service into Visual Studio 2010](http://channel9.msdn.com/Blogs/VSIPMarketing/VSX212-Adding-a-Language-Service-into-Visual-Studio-2010)
