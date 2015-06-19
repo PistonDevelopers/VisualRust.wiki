@@ -12,6 +12,8 @@ VS Extensibility is a technology that changed over years and one that that lacks
 * [WiX 3.X tutorial](http://wix.tramontana.co.hu/tutorial)
 * [Custom Tools Explained](http://www.codeproject.com/Articles/31257/Custom-Tools-Explained)
 * [Using EnableVSIPLogging to identify menus and commands](http://blogs.msdn.com/b/dr._ex/archive/2007/04/17/using-enablevsiplogging-to-identify-menus-and-commands-with-vs-2005-sp1.aspx)
+* [Visual Studio Project System Extensibility Documentation](https://github.com/Microsoft/VSProjectSystem)
+
 
 # Projects
 * [Python Tools](https://github.com/Microsoft/PTVS)
