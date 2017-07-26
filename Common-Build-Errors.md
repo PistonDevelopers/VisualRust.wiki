@@ -20,7 +20,7 @@ You may not have `git lfs` installed, or installed it after you cloned the repos
 * Re-clone the repository, or manually re-checkout the relevant files:
   * `rm -rf build lib`
   * `git checkout build lib`
-  * Check `.gitattributes` for any other files marked `filter=lfs`
+  * Check [`.gitattributes`](../../blob/master/.gitattributes) for any other files marked `filter=lfs`
 * Clean and rebuild the solution
 
 ---
